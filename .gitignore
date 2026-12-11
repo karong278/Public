@@ -1,0 +1,21 @@
+# virtualenv
+.venv/
+
+# reference repos (official ADRec code, not part of this submission)
+ADRec/
+
+# nested git metadata (ReChorus is a clone; track its files as plain files)
+ReChorus/.git/
+ReChorus/.git.bak/
+
+# datasets, training logs, model weights (large / regenerable)
+ReChorus/data/
+ReChorus/log/
+ReChorus/model/
+
+# temp / log files
+*.log
+_req_extracted.txt
+
+# papers / assignment docs
+*.pdf
